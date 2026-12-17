@@ -30,6 +30,7 @@ Execute the program using runserver command.
 PROGRAM
 
 OUTPUT
+<img width="1250" height="639" alt="image" src="https://github.com/user-attachments/assets/bb7767ef-a434-4c0d-95bc-cad904db555f" />
 
 RESULT
 
