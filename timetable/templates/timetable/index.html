@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Timetable</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #191919;
+            color: white;
+            font-family: 'Courier New', monospace;
+            padding: 20px 30px;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 30px;
+        }
+
+        table {
+            width: 90%;
+            border-collapse: collapse;
+            margin: auto;
+            table-layout: fixed;
+        }
+
+        th, td {
+            border: 1px solid #383838;
+            padding: 12px 9px;
+            text-align: left;
+            height: 38px;
+        }
+
+        th {
+            color: #3985ed;
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+
+        .time {
+            color: #ff9d36;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+
+        .subject {
+            color: white;
+            font-weight: bold;
+            vertical-align: top;
+            padding-top: 12px;
+        }
+
+        .free {
+            background-color: #263e32;
+        }
+
+        .lunch {
+            background-color: #493b34;
+            text-align: center;
+            font-weight: bold;
+            font-style: italic;
+            letter-spacing: 1px;
+            padding: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Timetable</h1>
+
+    <table>
+        <tr>
+            <th>TIME</th>
+            <th>MONDAY</th>
+            <th>TUESDAY</th>
+            <th>WEDNESDAY</th>
+            <th>THURSDAY</th>
+            <th>FRIDAY</th>
+            <th>SATURDAY</th>
+        </tr>
+
+        <tr>
+            <td class="time">08 AM - 09 AM</td>
+            <td class="subject" rowspan="2">COMP.Arch</td>
+            <td class="subject" rowspan="2">Web App</td>
+            <td class="subject" rowspan="2">Crypto</td>
+            <td class="free" rowspan="2"></td>
+            <td class="subject" rowspan="2">Career</td>
+            <td class="subject" rowspan="2">Python</td>
+        </tr>
+
+        <tr>
+            <td class="time">09 AM - 10 AM</td>
+        </tr>
+
+        <tr>
+            <td class="time">10 AM - 11 AM</td>
+            <td class="subject" rowspan="2">Crypto</td>
+            <td class="subject" rowspan="2">Calculus</td>
+            <td class="free" rowspan="2"></td>
+            <td class="subject" rowspan="2">Python</td>
+            <td class="free" rowspan="2"></td>
+            <td class="subject" rowspan="2">COMP.Arch</td>
+        </tr>
+
+        <tr>
+            <td class="time">11 AM - 12 PM</td>
+        </tr>
+
+        <tr>
+            <td class="time">12 PM - 13 PM</td>
+            <td class="lunch" colspan="6">
+                ----------------------------------------LUNCH----------------------------------------
+            </td>
+        </tr>
+
+        <tr>
+            <td class="time">13 PM - 14 PM</td>
+            <td class="free" rowspan="2"></td>
+            <td class="subject" rowspan="2">Calculus</td>
+            <td class="free" rowspan="2"></td>
+            <td class="subject" rowspan="2">Web App</td>
+            <td class="free" rowspan="2"></td>
+            <td class="subject" rowspan="2">Digital</td>
+        </tr>
+
+        <tr>
+            <td class="time">14 PM - 15 PM</td>
+        </tr>
+
+        <tr>
+            <td class="time">15 PM - 16 PM</td>
+            <td class="free" rowspan="2"></td>
+            <td class="free" rowspan="2"></td>
+            <td class="subject" rowspan="2">Python</td>
+            <td class="subject" rowspan="2">Digital</td>
+            <td class="subject" rowspan="2">Web App</td>
+            <td class="free" rowspan="2"></td>
+        </tr>
+
+        <tr>
+            <td class="time">16 PM - 17 PM</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
